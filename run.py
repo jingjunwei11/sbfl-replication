@@ -1,7 +1,7 @@
 """Offline entry point. Reference values are used for comparisons only."""
 import os
 from common import *
-import sarhan,slice,delta,proximity
+import sarhan,slice,delta,proximity,shared
 
 def compare():
     refs={}
@@ -28,7 +28,7 @@ def compare():
     print('DDMIN matches out of',len(dd),'(size, statement, predicate, hybrid):',
           [sum(x[i]==x[i+4] for x in dd) for i in range(3,7)])
     assert len(rows)==132 and len(check)==450
-    for name,n in [('chart',26),('defects',321),('proximity',15),('pairs',537)]:
+    for name,n in [('chart',26),('defects',321),('proximity',15),('pairs',537),('shared',8),('backward',300)]:
         assert len(list(csv.DictReader((OUT/(name+'.csv')).open())))==n
 
 if __name__=='__main__':
@@ -37,5 +37,6 @@ if __name__=='__main__':
     sarhan.run()
     slice.run()
     delta.run()
+    shared.run()
     proximity.run()
     compare()

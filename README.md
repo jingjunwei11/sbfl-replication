@@ -16,6 +16,7 @@ Windows 可使用 py -3 run.py。程序会覆盖 results 下的同名 CSV。保�
 - slice.py 从 EE1、EE2 的 0/1 普通覆盖、切片覆盖和通过标识重算 132 组排名与检查代价。覆盖来自作者 JSR，未重新运行切片器。slice.csv 比较 Java 排名、精确浮点相等与未作零截断的公式。dx_check.csv 按论文表 5、6、8、9 核对，行号按矩阵的 Java 文件头加两行。检查时对每个类只取其对应测试。
 - delta.py 直接运行 data/quix 下的程序、参考实现和测试。对每个失败输入执行子集与补集最小化，用 sys.settrace 获取行覆盖，用 AST 记录条件与循环，递归缓存按输入清空。trials.csv 记录每个中间输入，delta.csv 是五种评分与参考记录的对照。Levenshtein 第四个失败种子新增 60 个输入，参考数据无匹配，按生成数和次序配对其余五组。if_only.csv 不记录循环条件。delta_summary.csv 的 new、extended、subset、archive 分别为 18 组配对重跑、19 组全重跑、作者四程序记录和作者 106 程序记录。各程序先取均值再取中位数。Codeflaws 只参与归档核算。
 - proximity.py 在 middle 实测和 thefuck 第 17 号缺陷的事件上运行 PWFL-L。用每行最后一次出现的测试块位置除以块数，在覆盖它的失败测试间取均值。proximity.csv 为结果。pairs.csv 是扩展实验，用 179 个版本的调用记录，按测试编号排序，将第 i 个失败调用集合前接第 (i+shift) mod P 个通过集合模拟双行测试，保留原通过测试。它不还原真实断言顺序。archive.csv 对 310 份逐版本记录取均值，pw_check.csv 比对原论文表 1 的未加权组和表 2，bootstrap.csv 对 L 与基线按版本配对抽样。
+- shared.py 在最长公共子串长度程序上固定八组输入，重跑四种方法。backward.csv 保留每次执行的覆盖与动态切片。依据当前程序的语句语义追踪循环、条件、字典最近写入和返回值依赖，未实现通用 Python 切片器。shared.csv 逐组报告第 9 行的平均并列名次。paired 和 weighted 使用相同双块覆盖，一项通过输入置于一项失败输入前，按组内生成次序循环配对。
 - O、T、SB、G、J、D、N、GP 对应 Ochiai、Tarantula、Sarhan–Beszédes、GenProg、Jaccard、DStar、Naish2、GP13。排名从 1 开始。没有通过测试时 DDMIN 的 T 按作者程序取正无穷。
 
 ## 数据与出处
@@ -29,6 +30,6 @@ data 中的压缩文件为 gzip JSON。matrix 是逐测试二值矩阵。defects
 
 ## 可选操作
 
-若需复核数据转换，将上述材料依次命名为 xa.zip、tcas.zip（EE1_EE2_matrices.zip）、dd.zip、quix.zip、pwfl.zip、bugs.zip。放入同一目录 DIR，GitHub 项目使用 ZIP 源码。将华盛顿大学 data/项目/编号/gzoltar-files.tar.gz 保存为 DIR/gz/项目-编号.tgz。可用 python3 prepare.py DIR 和 python3 defects.py DIR 重建压缩输入。原论文数值单独保存在两个 published.csv 中，顺序与论文相同。
+若需复核数据转换，将上述材料依次命名为 xa.zip、tcas.zip（EE1_EE2_matrices.zip）、dd.zip、quix.zip、pwfl.zip、bugs.zip。放入同一目录 DIR，GitHub 项目使用 ZIP 源码。将华盛顿大学 data/项目/编号/gzoltar-files.tar.gz 保存为 DIR/gz/项目-编号.tgz。可用 python3 prepare.py DIR 和 python3 defects.py DIR 重建压缩输入。原论文数值单独保存在dx_published.csv 和 pw_published.csv 中，顺序与论文相同。
 
 图表在 MATLAB R2025b 中于根目录运行 addpath('matlab'); draw ，也可以手动启动 GitHub Actions 的 MATLAB tables and plots 工作流。绘图与计分相互独立。

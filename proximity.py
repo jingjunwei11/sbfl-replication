@@ -87,6 +87,6 @@ def archive():
     rows=[]
     for i,m in zip([1,3,5],['top1','exam','we']):
         dx=[r[i+1]-r[i] for r in pairs]
-        boot=sorted(sum(rng.choices(dx,k=len(dx)))/len(dx) for _ in range(5000))
+        boot=sorted(math.fsum(rng.choices(dx,k=len(dx)))/len(dx) for _ in range(5000))
         rows.append([m,sum(x>0 for x in dx),dx.count(0),sum(x<0 for x in dx),mean(dx),boot[124],boot[4874]])
     write('bootstrap','indicator positive equal negative delta low high',rows)
