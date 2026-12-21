@@ -33,3 +33,15 @@ data 中的压缩文件为 gzip JSON。matrix 是逐测试二值矩阵。defects
 若需复核数据转换，将上述材料依次命名为 xa.zip、tcas.zip（EE1_EE2_matrices.zip）、dd.zip、quix.zip、pwfl.zip、bugs.zip。放入同一目录 DIR，GitHub 项目使用 ZIP 源码。将华盛顿大学 data/项目/编号/gzoltar-files.tar.gz 保存为 DIR/gz/项目-编号.tgz。可用 python3 prepare.py DIR 和 python3 defects.py DIR 重建压缩输入。原论文数值单独保存在dx_published.csv 和 pw_published.csv 中，顺序与论文相同。
 
 图表在 MATLAB R2025b 中于根目录运行 addpath('matlab'); draw ，也可以手动启动 GitHub Actions 的 MATLAB tables and plots 工作流。绘图与计分相互独立。
+
+## v2.0 配对对照与统计分析
+
+运行入口仍为 python3 run.py。所有新增实验由 controls.py 执行。版本 1.0 保留原来的逐项核对结果。新增的对照均属于扩展实验，不能当作作者原论文报告的数值。
+
+1. Java 失败测试删减。defects.py 在导入时额外保存 failed_masks.json.gz，按覆盖同一组失败测试的代码行和通过次数压缩。每个版本的第 j 个失败测试对应整数的第 j 个低位。121 个多失败版本分别穷举只保留一项、只去掉一项的选择。failure_removal.csv 中 covered 为 0 时没有目标行被剩余失败测试执行，名次编码为候选数加一。计算名次变化频数时单列这些情况。java_projects.csv 给出项目差值、归一化差值与逐项目剔除后的版本均值。
+2. TCAS 析因实验。factorial.csv 按变体、布局和公式保存原始 80 行、共同 65 行的基线、仅替换失败覆盖、仅替换通过覆盖、全部替换五种结果。后三种与共同基线使用相同列。interaction 等于双替换减去两个单替换结果再加共同基线。factorial_summary.csv 对 11 个变体取均值。
+3. DDMIN 输入对照。deletions.csv 的 rep=0 是原始最小化，1 至 30 为保持输入数和各长度频数的随机删除。对每个长度的不同子序列按字典序编号后均匀无放回抽样。分隔符也允许删除。w0 至 w100 为五种谓词权重下的平均并列名次，缺失谓词赋零。w100 与作者的谓词专用 EXAM 评价口径不同。by_seed.csv 和 generator.csv 分别按种子、程序聚合。mutants.csv 在参考实现的字符比较上翻转等号，重放相同输入。未触发失败的变体不计算名次。
+4. PWFL 方向对照。在 179 个版本的失败调用前，随机有放回抽取 1、3、7 个通过测试块，每个版本和长度重复 30 次。随机流按版本、失败测试和重复编号固定，短前缀包含于长前缀。pw_repeats.csv 的三列名次分别为不加权、越晚权重越高、反向计算距离。每组三个处理的覆盖并集相同。pw_versions.csv 按版本汇总，pw_dose.csv 按长度汇总，pw_projects.csv 用一个前置块做项目级比较。
+5. tests.csv 给出两个双侧符号翻转检验。先在每个版本内计算相对基线的名次差除以候选数，再在项目内取均值，以项目为单位枚举所有正负号组合。报告项目等权平均差（百分点）与 Holm 校正值。其解释依赖项目差值在零假设下可独立翻转的假设。重复运行与同项目版本不作独立样本。随机流以 2026 和各层编号组成的字符串初始化。
+
+还可用 python3 check_controls.py 运行独立校验。MATLAB 生成的扩展图表位于 rendered。图表以对应的 CSV 为输入，先运行计分程序即可重新绘制。

@@ -1,7 +1,7 @@
 """Offline entry point. Reference values are used for comparisons only."""
 import os
 from common import *
-import sarhan,slice,delta,proximity,shared
+import sarhan,slice,delta,proximity,shared,controls
 
 def compare():
     refs={}
@@ -39,4 +39,5 @@ if __name__=='__main__':
     delta.run()
     shared.run()
     proximity.run()
+    controls.run()
     compare()

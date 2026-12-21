@@ -58,6 +58,42 @@ for i=1:height(t)
     s(end+1)=join([t.variant(i) compose('%.1f',100*[t.top1(i) t.top5(i) t.top10(i)]) compose('%.3f',t.exam(i)) compose('%.1f',t.we(i)/1000)]," & ");
 end
 rows(out,'pw',s)
+% Matched controls. Input files contain unrounded run outputs.
+c=loadcsv('results/java_projects.csv');
+s=strings(0);
+for i=1:height(c)
+    s(end+1)=join([c.project(i) string(c.versions(i)) compose('%.2f',[c.deltaRank(i) c.deltaPct(i) c.leaveOutRank(i)])]," & ");
+end
+rows(out,'projects',s)
+c=loadcsv('results/factorial_summary.csv');
+s=strings(0);
+for i=1:height(c)
+    s(end+1)=join([c.group(i)+"-"+c.metric(i) compose('%.2f',[c.common(i) c.failOnly(i) c.passOnly(i) c.both(i) c.interaction(i)])]," & ");
+end
+rows(out,'factorial',s)
+c=loadcsv('results/pw_dose.csv');
+s=strings(0);
+for i=1:height(c)
+    s(end+1)=join([string(c.prefixes(i)) compose('%.2f',[c.unweighted(i) c.recent(i) c.reverse(i)]) string([c.better(i) c.worse(i)])]," & ");
+end
+rows(out,'dose',s)
+c=loadcsv('results/generator.csv');
+x=0:.25:1;
+f=figure('Visible','off','Color','w','Position',[0 0 436 275]);
+ax=axes(f);hold(ax,'on')
+plot(ax,x,mean(c{:,5:9},1),'-o','Color',blue,'LineWidth',1.35,'MarkerSize',6);
+plot(ax,x,mean(c{:,10:14},1),'--s','Color',rust,'LineWidth',1.2,'MarkerSize',5);
+set(ax,'XTick',x,'YTick',1:5,'XLim',[-.04 1.04],'YLim',[.9 5.4]);
+xlabel(ax,'Predicate weight');ylabel(ax,'Mean rank')
+legend(ax,{'DDMIN','Length-matched deletion'},'Location','northwest','Box','off','FontSize',10)
+finish(f,ax,out,'predicate')
+s=strings(0);
+names=["括号","子串","编辑距离","子序列"];
+for i=1:height(c)
+    s(end+1)=join([names(i) string(c.seeds(i)) compose('%.2f',[c.originalF(i) c.randomF(i) c.d50(i) c.r50(i)])]," & ");
+end
+rows(out,'seeds',s)
+
 end
 function rows(out,n,s)
 fid=fopen(fullfile(out,[n '.tex']),'w','n','UTF-8');

@@ -3,7 +3,7 @@ import functools,ast,sys
 
 faults={'is_valid_parenthesization':12,'lcs_length':9,'levenshtein':6,'longest_common_subsequence':6}
 
-def driver(name,loops=True):
+def driver(name,loops=True,flip=None):
     edges=set()
     def predicate(line,value):
         edges.add((line,bool(value)))
@@ -14,8 +14,14 @@ def driver(name,loops=True):
             yield it
         predicate(line,False)
     def load(pre):
-        path=DATA/'quix'/(pre+name+'.py')
+        invert=flip is not None and pre=='bug_'
+        path=DATA/'quix'/(('ref_' if invert else pre)+name+'.py')
         tree=ast.parse(path.read_text())
+        if invert:
+            choices=[x.test for x in ast.walk(tree) if isinstance(x,ast.If) and x.lineno==flip]
+            assert len(choices)==1 and isinstance(choices[0],ast.Compare)
+            assert len(choices[0].ops)==1 and isinstance(choices[0].ops[0],ast.Eq)
+            choices[0].ops[0]=ast.NotEq()
         for node in ast.walk(tree):
             if loops and isinstance(node,ast.For):
                 node.iter=ast.copy_location(ast.Call(ast.Name('iterate',ast.Load()),[ast.Constant(node.lineno),node.iter],[]),node.iter)
