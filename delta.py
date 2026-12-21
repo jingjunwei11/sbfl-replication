@@ -3,7 +3,7 @@ import functools,ast,sys
 
 faults={'is_valid_parenthesization':12,'lcs_length':9,'levenshtein':6,'longest_common_subsequence':6}
 
-def driver(name,loops=True,flip=None):
+def driver(name):
     edges=set()
     def predicate(line,value):
         edges.add((line,bool(value)))
@@ -14,16 +14,10 @@ def driver(name,loops=True,flip=None):
             yield it
         predicate(line,False)
     def load(pre):
-        invert=flip is not None and pre=='bug_'
-        path=DATA/'quix'/(('ref_' if invert else pre)+name+'.py')
+        path=DATA/'quix'/(pre+name+'.py')
         tree=ast.parse(path.read_text())
-        if invert:
-            choices=[x.test for x in ast.walk(tree) if isinstance(x,ast.If) and x.lineno==flip]
-            assert len(choices)==1 and isinstance(choices[0],ast.Compare)
-            assert len(choices[0].ops)==1 and isinstance(choices[0].ops[0],ast.Eq)
-            choices[0].ops[0]=ast.NotEq()
         for node in ast.walk(tree):
-            if loops and isinstance(node,ast.For):
+            if isinstance(node,ast.For):
                 node.iter=ast.copy_location(ast.Call(ast.Name('iterate',ast.Load()),[ast.Constant(node.lineno),node.iter],[]),node.iter)
             if isinstance(node,ast.If):
                 node.test=ast.copy_location(ast.Call(ast.Name('record',ast.Load()),[ast.Constant(node.lineno),node.test],[]),node.test)
@@ -51,11 +45,11 @@ def driver(name,loops=True,flip=None):
         return actual==expected,lines,edges.copy()
     return trial
 
-def minimize(args,trial):
+def minimize(args,trial,raw=False):
     visited={}
     def fails(s):
         if s not in visited:
-            inp=s.split('_')
+            inp=[s] if raw else s.split('_')
             if len(inp)<len(args):inp.append('')
             visited[s]=trial(tuple(inp))
         return not visited[s][0]
@@ -80,6 +74,7 @@ def minimize(args,trial):
     return s,visited
 
 def evaluate(tests,fault):
+    if isinstance(fault,int):fault=[fault]
     stm=spectrum([(p,l) for p,l,b in tests])
     pred=spectrum([(p,b) for p,l,b in tests])
     for m in 'TOGJD':
@@ -87,29 +82,24 @@ def evaluate(tests,fault):
         b={}
         for (i,t),v in pred.items():b[i]=max(b.get(i,0),v[m])
         hybrid={i:(v+b.get(i,0))/2 for i,v in a.items()}
-        exams=[mid(d.values(),d[fault])/len(a) if fault in d else 1.0 for d in [a,b,hybrid]]
+        exams=[min((mid(d.values(),d[t])/len(a) for t in fault if t in d),default=1.0) for d in [a,b,hybrid]]
         yield m,exams
 
 def run():
     rows=[]
-    alt=[]
     details=[]
     for name,fault in faults.items():
         trial=driver(name)
-        simple=driver(name,False)
         idx=0
         for line in (DATA/'quix'/(name+'.json')).read_text().splitlines():
             args,_=json.loads(line)
             if trial(args)[0]:continue
             idx+=1
             small,suite=minimize(args,trial)
-            _,sub=minimize(args,simple)
-            for m,ex in evaluate(list(sub.values()),fault):alt.append([name,idx,m,ex[2]])
             for sample,(passed,lines,edges) in suite.items():
                 details.append([name,idx,sample,int(passed),' '.join(map(str,sorted(lines))),' '.join(str(i) + ('T' if b else 'F') for i,b in sorted(edges)),small])
             for m,exams in evaluate(list(suite.values()),fault):
                 rows.append([name,idx,m,len(suite)-1,*exams])
-    write('if_only','name suite metric hybrid',alt)
     write('trials','name suite input passed lines predicates minimal',details)
     # Only read comparison data AFTER generating and ranking the tests.
     records=read('dd_reference')
@@ -123,11 +113,3 @@ def run():
         return orig[name,suite,m]
     write('delta','name suite metric generated stmt pred hybrid refN refS refP refH',
           [[*r,*match(*r)] for r in rows])
-    summary=[]
-    for key,src in [('new',[r for r in rows if match(*r)[0]!='']),('extended',rows),('subset',[r for r in records if r[0] in faults]),('archive',records)]:
-        for m in 'TOGJD':
-            groups=defaultdict(list)
-            for name,idx,metric,n,*ex in src:
-                if metric==m:groups[name].append(ex)
-            summary.append([key,m,len(groups),*[median(mean(x[i] for x in v) for v in groups.values()) for i in range(3)]])
-    write('delta_summary','source metric subjects stmt pred hybrid',summary)

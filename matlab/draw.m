@@ -1,99 +1,80 @@
 function draw
-% Run in the project root with MATLAB R2025b.
-out='rendered';if ~isfolder(out),mkdir(out);end
-loadcsv=@(p)readtable(p,'TextType','string','VariableNamingRule','preserve');
-blue=[0.08 .27 .45]; rust=[.68 .28 .13];
-d=loadcsv('results/defects.csv');
-f=figure('Visible','off','Color','w','Position',[0 0 430 315]);
-ax=axes(f);hold(ax,'on')
-set(ax,'XScale','log','YScale','log')
-plot(ax,[1 1e5],[1 1e5],'-','Color',[.55 .55 .55],'LineWidth',.85);
-for i=1:3
-    choose={d.O==d.SB,d.O>d.SB,d.O<d.SB};colors={[.68 .69 .70],blue,rust};
-    j=choose{i};scatter(ax,d.O(j),d.SB(j),15,colors{i},'filled');
-end
-text(ax,1.32,4700,'Closure-6','Color',rust,'FontSize',11)
-set(ax,'XLim',[.85 50000],'YLim',[.85 50000],'XTick',10.^(0:4),'YTick',10.^(0:4));
-xlabel(ax,'Ochiai rank');ylabel(ax,'SB rank');
-finish(f,ax,out,'ranks')
-d=loadcsv('results/slice.csv');
-a=d(d.group=="EE1" & d.metric=="O" & d.mode=="line",:);
-b=d(d.group=="EE1" & d.metric=="O" & d.mode=="checked",:);
-assert(all(a.name==b.name))
-f=figure('Visible','off','Color','w','Position',[0 0 440 298]);
-ax=axes(f);hold(ax,'on')
-y=1:height(a);
-plot(ax,[a.we b.we]',[y;y],'-','Color',[.66 .67 .68],'LineWidth',1.1)
-v=plot(ax,a.we,y,'o','Color',blue,'MarkerSize',6,'LineWidth',1.3);
-w=plot(ax,b.we,y,'x','Color',rust,'MarkerSize',7,'LineWidth',1.35);
-set(ax,'YTick',y,'YTickLabel',a.name,'YDir','reverse','YLim',[.35 11.6],'XLim',[-1.5 50]);
-xlabel(ax,'Wasted effort (lines)')
-legend(ax,[v,w],{'Line coverage','Dynamic slice'},'Location','northoutside','Orientation','horizontal','Box','off','FontSize',10);
-finish(f,ax,out,'slice')
-z=loadcsv('results/rank_summary.csv');
+out='rendered';
+if ~exist(out,'dir'),mkdir(out);end
+loadcsv=@(k)readtable(fullfile('results',k+".csv"),"TextType","string");
+a=loadcsv("sb_summary");
 s=strings(0);
-for i=1:6
-    s(end+1)=join([z.corpus(i) z.metric(i) compose('%.2f',z.meanRank(i)) compose('%.1f',z.medianRank(i)) string([z.top1(i) z.top10(i)])]," & ");
-end
-rows(out,'sb',s)
-t=loadcsv('results/slice_summary.csv');
-s=strings(0);
-for i=1:3
-    for j=[i i+3 i+9]
-        names=["普通","切片一","切片二"];
-        s(end+1)=join([t.metric(j) names(1+(j>3)+(j>6)) string([t.first(j) t.five(j)]) compose('%.2f',t.we(j))]," & ");
+for j=[2 8]
+    for i=1:height(a)
+        s(end+1)=join([a.metric(i) string(a{i,j}) compose('%.2f',a{i,j+1}) string(a{i,j+2:j+5})]," & ");
     end
 end
-rows(out,'dx',s)
-q=loadcsv('results/delta_summary.csv');
+rows(out,'sb',s)
+a=loadcsv("dx_summary");
 s=strings(0);
-for i=1:5
-    s(end+1)=join([q.metric(i) compose('%.3f',[q.stmt(i) q.hybrid(i) q.hybrid(i+10) q.hybrid(i+15)])]," & ");
+for i=1:height(a)
+    label=["普通","切片"];
+    s(end+1)=join([label(a.mode(i)) a.metric(i) string(a{i,3:4}) compose('%.2f',a{i,5}) string(a{i,6:7}) compose('%.2f',a{i,8})]," & ");
+end
+rows(out,'dx',s)
+a=loadcsv("dd_summary");b=loadcsv("dd_subject");
+s=strings(0);
+for m=["O" "J" "T" "D" "G"]
+    x=a{a.metric==m & a.source=="matched",5:7};
+    y=a{a.metric==m & a.source=="rerun",5:7};
+    k=b.metric==m;
+    h=sum(abs(b.refH(k)-b.hybrid(k))<1e-9);
+    s(end+1)=join([m compose('%.3f',[x y]) string(h)]," & ");
 end
 rows(out,'dd',s)
-t=loadcsv('results/archive.csv');
-t=t(t.metric=="O" & t.scenario=="average",:);
+a=loadcsv("pw");
 s=strings(0);
-for i=1:height(t)
-    s(end+1)=join([t.variant(i) compose('%.1f',100*[t.top1(i) t.top5(i) t.top10(i)]) compose('%.3f',t.exam(i)) compose('%.1f',t.we(i)/1000)]," & ");
+for m=["O" "T" "D" "N" "GP"]
+    x=a(a.metric==m,:);
+    v=[];
+    for n=["line" "line_line"]
+        t=x(x.mode==n,:);
+        v=[v mean(t.refExam) mean(t.exam) sum(abs(t.refExam-t.exam)<1e-9 & t.refWE==t.we)];
+    end
+    s(end+1)=join([m compose('%.4f',v(1:2)) string(v(3)) compose('%.4f',v(4:5)) string(v(6))]," & ");
 end
 rows(out,'pw',s)
-% Matched controls. Input files contain unrounded run outputs.
-c=loadcsv('results/java_projects.csv');
+% Literal aggregate values from the articles, independent of the replication.
 s=strings(0);
-for i=1:height(c)
-    s(end+1)=join([c.project(i) string(c.versions(i)) compose('%.2f',[c.deltaRank(i) c.deltaPct(i) c.leaveOutRank(i)])]," & ");
+for m=["O" "J"]
+    d=loadcsv("dd_summary");
+    s(end+1)=join(["DDMIN-LOC" m "0.19" compose('%.4f',d.hybrid(d.metric==m & d.source~="archive")')]," & ");
 end
-rows(out,'projects',s)
-c=loadcsv('results/factorial_summary.csv');
+rows(out,'published',s)
+x=a(a.metric=="O",:);
 s=strings(0);
-for i=1:height(c)
-    s(end+1)=join([c.group(i)+"-"+c.metric(i) compose('%.2f',[c.common(i) c.failOnly(i) c.passOnly(i) c.both(i) c.interaction(i)])]," & ");
+for i=1:2
+    lab=["基线" "PWFL-L"]; orig=[.172 .170]; we=["10.8k" "10.7k"]; acc=["9.8" "11.5"];
+    kind=["line" "line_line"]; u=x(x.mode==kind(i),:);
+    s(end+1)=join([lab(i) acc(i) compose('%.3f',orig(i)) we(i) compose('%.4f',mean(u.exam)) compose('%.1f',mean(u.we))]," & ");
 end
-rows(out,'factorial',s)
-c=loadcsv('results/pw_dose.csv');
-s=strings(0);
-for i=1:height(c)
-    s(end+1)=join([string(c.prefixes(i)) compose('%.2f',[c.unweighted(i) c.recent(i) c.reverse(i)]) string([c.better(i) c.worse(i)])]," & ");
-end
-rows(out,'dose',s)
-c=loadcsv('results/generator.csv');
-x=0:.25:1;
-f=figure('Visible','off','Color','w','Position',[0 0 436 275]);
-ax=axes(f);hold(ax,'on')
-plot(ax,x,mean(c{:,5:9},1),'-o','Color',blue,'LineWidth',1.35,'MarkerSize',6);
-plot(ax,x,mean(c{:,10:14},1),'--s','Color',rust,'LineWidth',1.2,'MarkerSize',5);
-set(ax,'XTick',x,'YTick',1:5,'XLim',[-.04 1.04],'YLim',[.9 5.4]);
-xlabel(ax,'Predicate weight');ylabel(ax,'Mean rank')
-legend(ax,{'DDMIN','Length-matched deletion'},'Location','northwest','Box','off','FontSize',10)
-finish(f,ax,out,'predicate')
-s=strings(0);
-names=["括号","子串","编辑距离","子序列"];
-for i=1:height(c)
-    s(end+1)=join([names(i) string(c.seeds(i)) compose('%.2f',[c.originalF(i) c.randomF(i) c.d50(i) c.r50(i)])]," & ");
-end
-rows(out,'seeds',s)
-
+rows(out,'fse',s)
+blue=[.10 .27 .43]; rust=[.66 .29 .14];
+a=loadcsv("dx"); t=a(a.metric=="O" & a.mode==2,:);
+f=figure('Visible','off','Color','w','Position',[50 50 450 265]);ax=axes(f);hold(ax,'on');
+k=1:height(t);
+plot(ax,[k;k],[t.origWE t.we]','-','Color',[.66 .66 .66],'LineWidth',1.3);
+u=plot(ax,k,t.origWE,'o','Color',blue,'MarkerSize',7,'LineWidth',1.3);
+v=plot(ax,k,t.we,'x','Color',rust,'MarkerSize',7,'LineWidth',1.5);
+set(ax,'XTick',k,'XTickLabel',string([1 2 3 5:12]),'YTick',0:10:50,'XLim',[.4 11.6],'YLim',[-2 56]);
+xlabel(ax,'TCAS mutant');ylabel(ax,'Wasted effort');
+legend(ax,[u v],{'DX 2026','Replication'},'Location','northoutside','Orientation','horizontal','Box','off','FontSize',11);
+finish(f,ax,out,'tcas')
+t=b(b.metric=="O",:);
+f=figure('Visible','off','Color','w','Position',[50 50 375 290]);ax=axes(f);hold(ax,'on');
+plot(ax,[0 1],[0 1],'--','Color',[.45 .45 .45],'LineWidth',1);
+plot(ax,t.refH,t.hybrid,'o','Color',blue,'MarkerSize',5,'LineWidth',1);
+k=startsWith(t.subject,"8-B-bug-37890-");
+plot(ax,t.refH(k),t.hybrid(k),'o','Color',rust,'MarkerFaceColor',rust,'MarkerSize',5);
+text(ax,t.refH(k)-.03,t.hybrid(k)+.065,'8-B / 37890','Color',rust,'FontSize',11);
+set(ax,'XTick',0:.2:1,'YTick',0:.2:1,'XLim',[0 1],'YLim',[0 1]);
+xlabel(ax,'Archived EXAM');ylabel(ax,'Rerun EXAM');
+finish(f,ax,out,'dd')
 end
 function rows(out,n,s)
 fid=fopen(fullfile(out,[n '.tex']),'w','n','UTF-8');
