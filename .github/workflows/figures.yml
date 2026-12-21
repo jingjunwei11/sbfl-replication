@@ -1,0 +1,23 @@
+name: MATLAB tables and plots
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: matlab-actions/setup-matlab@v3
+        with:
+          release: R2025b
+      - uses: matlab-actions/run-command@v3
+        with:
+          command: addpath('matlab'); draw
+      - uses: actions/upload-artifact@v4
+        with:
+          name: typeset
+          path: rendered/
+          if-no-files-found: error

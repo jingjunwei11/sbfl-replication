@@ -1,0 +1,646 @@
+name,suite,input,passed,lines,predicates,minimal
+is_valid_parenthesization,1,((,0,3 4 5 6 12,4F 4T 5T,(
+is_valid_parenthesization,1,(,0,3 4 5 6 12,4F 4T 5T,(
+lcs_length,1,witch_sandwich,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,witch_s,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ch_ch
+lcs_length,1,andwich,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,witc,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,h_sa,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ch_ch
+lcs_length,1,ndwi,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,h_sandwich,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,witcndwich,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,witch_sach,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,wit,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch_,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,sac,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,h,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch_sach,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,_s,1,2 4 6 11,6F,ch_ch
+lcs_length,1,ac,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,_sach,1,2 4 6 11,6F,ch_ch
+lcs_length,1,chach,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch_sh,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,ch_sac,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,c,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,_,1,2 4 6 11,6F,ch_ch
+lcs_length,1,s,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,a,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,h_sach,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,c_sach,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,chsach,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch_ach,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,h_ach,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,c_ach,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,ch_ch,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,h_ch,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,c_ch,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,chch,1,2 4 6 7 11,6F 6T 7F,ch_ch
+lcs_length,1,ch_h,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,1,ch_c,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ch_ch
+lcs_length,2,meow_homeowner,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,meow_ho,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,meowner,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,meow,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,_hom,1,2 4 6 11,6F,me_me
+lcs_length,2,eown,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,er,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,_homeowner,1,2 4 6 11,6F,me_me
+lcs_length,2,meoweowner,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,meow_homer,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,meo,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,w_h,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,me_me
+lcs_length,2,ome,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,r,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,w_homer,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,me_me
+lcs_length,2,meoomer,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,meow_hr,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,me_me
+lcs_length,2,meow_home,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,w_home,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,me_me
+lcs_length,2,meoome,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,meow_h,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,me_me
+lcs_length,2,me,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,ow,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,_h,1,2 4 6 11,6F,me_me
+lcs_length,2,om,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,e,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,ow_home,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,me_home,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,_home,1,2 4 6 11,6F,me_me
+lcs_length,2,meome,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,me_he,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,me_hom,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,m,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,_,1,2 4 6 11,6F,me_me
+lcs_length,2,h,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,o,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,e_home,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,m_home,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,mehome,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,me_ome,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,e_ome,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,m_ome,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,me_me,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,e_me,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,m_me,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,meme,1,2 4 6 7 11,6F 6T 7F,me_me
+lcs_length,2,me_e,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,2,me_m,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,me_me
+lcs_length,3,fun_function,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fun_fu,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fun,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,_fu,1,2 4 6 11,6F,fu_fu
+lcs_length,3,fu,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,n_,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,n_fu,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,fu_fu
+lcs_length,3,fufu,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,fun_,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,f,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,u,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,n,1,2 4 6 7 11,6F 6T 7F,fu_fu
+lcs_length,3,_,1,2 4 6 11,6F,fu_fu
+lcs_length,3,un_fu,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fn_fu,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fu_fu,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,u_fu,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,f_fu,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fu_u,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,3,fu_f,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,fu_fu
+lcs_length,4,cyborg_cyber,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cyborg,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,_cyber,1,2 4 6 11,6F,cy_cy
+lcs_length,4,cyb,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,org,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,_cy,1,2 4 6 11,6F,cy_cy
+lcs_length,4,ber,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,org_cyber,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cyb_cyber,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cybber,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,cyb_cy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cy,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,b_,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,b_cy,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,cy_cy
+lcs_length,4,cycy,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,cyb_,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,c,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,y,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,b,1,2 4 6 7 11,6F 6T 7F,cy_cy
+lcs_length,4,_,1,2 4 6 11,6F,cy_cy
+lcs_length,4,yb_cy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cb_cy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cy_cy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,y_cy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,c_cy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cy_y,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,4,cy_c,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,cy_cy
+lcs_length,5,physics_physics,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,physics_,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,physics,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,phys,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,ics_,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,ics,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,ics_physics,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ics_ics,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ic,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,s_,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,s,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,s_ics,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,icics,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,ics_s,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ics_ic,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,s_ic,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ic_ic
+lcs_length,5,icic,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,i,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,c,1,2 4 6 7 11,6F 6T 7F,ic_ic
+lcs_length,5,_,1,2 4 6 11,6F,ic_ic
+lcs_length,5,cs_ic,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,is_ic,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ic_ic,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,c_ic,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,i_ic,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ic_c,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,5,ic_i,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ic_ic
+lcs_length,6,space age_pace a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,space ag,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e_pace a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,spac,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e ag,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e_pa,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ee_e
+lcs_length,6,ce a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e age_pace a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e agce a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e age_pa,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e ,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ag,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e_,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,pa,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ce,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6, a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,age_pace a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e e_pace a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e pace a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e e_ce a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e_ce a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e ce a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,e e_ a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e e_ce,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6, ,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,_,1,2 4 6 11,6F,ee_e
+lcs_length,6,c,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6, e_ce a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,ee_ce a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,eece a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ee_e a,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e_e a,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,eee a,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ee_ a,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ee_e
+lcs_length,6,ee_ea,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,e_ea,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,ee_e
+lcs_length,6,eeea,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ee_a,1,2 4 6 7 8 11,6F 6T 7F 7T 8F,ee_e
+lcs_length,6,ee_e,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8T,ee_e
+lcs_length,6,e_e,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8T,ee_e
+lcs_length,6,eee,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,6,ee_,1,2 4 6 7 11,6F 6T 7F,ee_e
+lcs_length,7,flippy_floppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,flippy_,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,floppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,fli,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,ppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,_fl,1,2 4 6 11,6F,py_py
+lcs_length,7,opp,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,y,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,ppy_floppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,_floppy,1,2 4 6 11,6F,py_py
+lcs_length,7,ppyoppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,ppy_fly,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,ppy_flopp,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,_,1,2 4 6 11,6F,py_py
+lcs_length,7,f,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,l,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,o,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_floppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,y_floppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p_floppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,pyfloppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_loppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,y_loppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p_loppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,pyloppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_oppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,y_oppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p_oppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,pyoppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_ppy,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,y_ppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p_ppy,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,pyppy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_py,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,y_py,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,p_py,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,pypy,1,2 4 6 7 11,6F 6T 7F,py_py
+lcs_length,7,py_y,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,7,py_p,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,py_py
+lcs_length,8,acbdegcedbg_begcfeubk,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,acbdegcedbg,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,_begcfeubk,1,2 4 6 11,6F,gc_gc
+lcs_length,8,acbde,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gcedb,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,g_beg,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,cfeub,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,k,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gcedbg_begcfeubk,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gced,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,bg_b,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,egcf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,eubk,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,bg_begcfeubk,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcedegcfeubk,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gcedbg_beubk,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcedbg_begcf,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,bg_begcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcedegcf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gcedbg_b,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,ed,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,bg,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,_b,1,2 4 6 11,6F,gc_gc
+lcs_length,8,eg,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,cf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,edbg_begcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcbg_begcf,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_begcf,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,_begcf,1,2 4 6 11,6F,gc_gc
+lcs_length,8,gcegcf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gc_bcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_beg,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,g,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,c,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,_,1,2 4 6 11,6F,gc_gc
+lcs_length,8,b,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,e,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,f,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,c_begcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,g_begcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcbegcf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gc_egcf,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,c_egcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,g_egcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_gcf,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,c_gcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,g_gcf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcgcf,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gc_cf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_gf,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_gc,0,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,c_gc,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,g_gc,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gcgc,1,2 4 6 7 11,6F 6T 7F,gc_gc
+lcs_length,8,gc_c,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+lcs_length,8,gc_g,1,2 4 6 7 8 9 11,6F 6T 7F 7T 8F 8T,gc_gc
+levenshtein,1,electron_neutron,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,electron,1,2 3,2T,n_n
+levenshtein,1,_neutron,1,2 3,2T,n_n
+levenshtein,1,elec,1,2 3,2T,n_n
+levenshtein,1,tron,1,2 3,2T,n_n
+levenshtein,1,_neu,1,2 3,2T,n_n
+levenshtein,1,tron_neutron,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,trontron,1,2 3,2T,n_n
+levenshtein,1,tron_neu,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,tr,1,2 3,2T,n_n
+levenshtein,1,on,1,2 3,2T,n_n
+levenshtein,1,_n,1,2 3,2T,n_n
+levenshtein,1,eu,1,2 3,2T,n_n
+levenshtein,1,on_neutron,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,oneutron,1,2 3,2T,n_n
+levenshtein,1,on_ntron,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,_ntron,1,2 3,2T,n_n
+levenshtein,1,ontron,1,2 3,2T,n_n
+levenshtein,1,on_non,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,_non,1,2 3,2T,n_n
+levenshtein,1,onon,1,2 3,2T,n_n
+levenshtein,1,on_n,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,1,o,1,2 3,2T,n_n
+levenshtein,1,n,1,2 3,2T,n_n
+levenshtein,1,_,1,2 3,2T,n_n
+levenshtein,1,n_n,0,2 3 5 6,2F 2T 5T,n_n
+levenshtein,1,nn,1,2 3,2T,n_n
+levenshtein,1,n_,1,2 3,2T,n_n
+levenshtein,2,kitten_sitting,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,kitten_,1,2 3,2T,n_n
+levenshtein,2,sitting,1,2 3,2T,n_n
+levenshtein,2,kitt,1,2 3,2T,n_n
+levenshtein,2,en_s,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,2,itti,1,2 3,2T,n_n
+levenshtein,2,ng,1,2 3,2T,n_n
+levenshtein,2,en_sitting,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,en_,1,2 3,2T,n_n
+levenshtein,2,sit,1,2 3,2T,n_n
+levenshtein,2,tin,1,2 3,2T,n_n
+levenshtein,2,g,1,2 3,2T,n_n
+levenshtein,2,en_ting,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,en,1,2 3,2T,n_n
+levenshtein,2,_t,1,2 3,2T,n_n
+levenshtein,2,in,1,2 3,2T,n_n
+levenshtein,2,_ting,1,2 3,2T,n_n
+levenshtein,2,ening,1,2 3,2T,n_n
+levenshtein,2,en_tg,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,2,en_tin,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,_tin,1,2 3,2T,n_n
+levenshtein,2,enin,1,2 3,2T,n_n
+levenshtein,2,en_t,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,2,e,1,2 3,2T,n_n
+levenshtein,2,n,1,2 3,2T,n_n
+levenshtein,2,_,1,2 3,2T,n_n
+levenshtein,2,t,1,2 3,2T,n_n
+levenshtein,2,i,1,2 3,2T,n_n
+levenshtein,2,n_tin,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,ntin,1,2 3,2T,n_n
+levenshtein,2,n_in,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,2,_in,1,2 3,2T,n_n
+levenshtein,2,nin,1,2 3,2T,n_n
+levenshtein,2,n_n,0,2 3 5 6,2F 2T 5T,n_n
+levenshtein,2,_n,1,2 3,2T,n_n
+levenshtein,2,nn,1,2 3,2T,n_n
+levenshtein,2,n_,1,2 3,2T,n_n
+levenshtein,3,rosettacode_raisethysword,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,r_r
+levenshtein,3,rosettacode_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,rosetta,1,2 3,2T,r_r
+levenshtein,3,code_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,ros,1,2 3,2T,r_r
+levenshtein,3,ett,1,2 3,2T,r_r
+levenshtein,3,aco,1,2 3,2T,r_r
+levenshtein,3,de_,1,2 3,2T,r_r
+levenshtein,3,r,1,2 3,2T,r_r
+levenshtein,3,ettacode_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,rosacode_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,acode_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,rosde_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,ro,1,2 3,2T,r_r
+levenshtein,3,sd,1,2 3,2T,r_r
+levenshtein,3,e_,1,2 3,2T,r_r
+levenshtein,3,sde_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,roe_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,e_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,ror,1,2 3,2T,r_r
+levenshtein,3,roe_,1,2 3,2T,r_r
+levenshtein,3,o,1,2 3,2T,r_r
+levenshtein,3,e,1,2 3,2T,r_r
+levenshtein,3,_,1,2 3,2T,r_r
+levenshtein,3,oe_r,1,2 3 5 9 10 11 12,2F 2T 5F,r_r
+levenshtein,3,re_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,r_r,0,2 3 5 6,2F 2T 5T,r_r
+levenshtein,3,_r,1,2 3,2T,r_r
+levenshtein,3,rr,1,2 3,2T,r_r
+levenshtein,3,r_,1,2 3,2T,r_r
+levenshtein,4,amanaplanacanalpanama_docnoteidissentafastneverpreventsafatnessidietoncod,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,amanaplanacanalpanama_docnoteidissent,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,amanaplanacanalpana,1,2 3,2T,n_n
+levenshtein,4,ma_docnoteidissent,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,amanaplan,1,2 3,2T,n_n
+levenshtein,4,acanalpan,1,2 3,2T,n_n
+levenshtein,4,ama_docno,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,teidissen,1,2 3,2T,n_n
+levenshtein,4,t,1,2 3,2T,n_n
+levenshtein,4,acanalpanama_docnoteidissent,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,acanalp,1,2 3,2T,n_n
+levenshtein,4,anama_d,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ocnotei,1,2 3,2T,n_n
+levenshtein,4,dissent,1,2 3,2T,n_n
+levenshtein,4,anama_docnoteidissent,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,ocnoteidissent,1,2 3,2T,n_n
+levenshtein,4,anama_ddissent,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,anama_docnotei,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,anam,1,2 3,2T,n_n
+levenshtein,4,a_do,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,cnot,1,2 3,2T,n_n
+levenshtein,4,ei,1,2 3,2T,n_n
+levenshtein,4,a_docnotei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,anamcnotei,1,2 3,2T,n_n
+levenshtein,4,anama_doei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,anama_docnot,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,an,1,2 3,2T,n_n
+levenshtein,4,am,1,2 3,2T,n_n
+levenshtein,4,a_,1,2 3,2T,n_n
+levenshtein,4,do,1,2 3,2T,n_n
+levenshtein,4,cn,1,2 3,2T,n_n
+levenshtein,4,ot,1,2 3,2T,n_n
+levenshtein,4,ama_docnotei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ana_docnotei,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,andocnotei,1,2 3,2T,n_n
+levenshtein,4,ana_cnotei,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,a_cnotei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ancnotei,1,2 3,2T,n_n
+levenshtein,4,ana_otei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ana_cnei,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,a_cnei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ancnei,1,2 3,2T,n_n
+levenshtein,4,ana_ei,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ana_cn,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,a_cn,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,ancn,1,2 3,2T,n_n
+levenshtein,4,ana_,1,2 3,2T,n_n
+levenshtein,4,a,1,2 3,2T,n_n
+levenshtein,4,n,1,2 3,2T,n_n
+levenshtein,4,_,1,2 3,2T,n_n
+levenshtein,4,c,1,2 3,2T,n_n
+levenshtein,4,na_cn,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,aa_cn,1,2 3 5 9 10 11 12,2F 2T 5F,n_n
+levenshtein,4,an_cn,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,n_cn,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,n_n
+levenshtein,4,_cn,1,2 3,2T,n_n
+levenshtein,4,ncn,1,2 3,2T,n_n
+levenshtein,4,n_n,0,2 3 5 6,2F 2T 5T,n_n
+levenshtein,4,_n,1,2 3,2T,n_n
+levenshtein,4,nn,1,2 3,2T,n_n
+levenshtein,4,n_,1,2 3,2T,n_n
+levenshtein,5,abcdefg_gabcdef,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,f_f
+levenshtein,5,abcdefg_,1,2 3,2T,f_f
+levenshtein,5,gabcdef,1,2 3,2T,f_f
+levenshtein,5,abcd,1,2 3,2T,f_f
+levenshtein,5,efg_,1,2 3,2T,f_f
+levenshtein,5,gabc,1,2 3,2T,f_f
+levenshtein,5,def,1,2 3,2T,f_f
+levenshtein,5,efg_gabcdef,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,f_f
+levenshtein,5,efg_def,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,f_f
+levenshtein,5,ef,1,2 3,2T,f_f
+levenshtein,5,g_,1,2 3,2T,f_f
+levenshtein,5,de,1,2 3,2T,f_f
+levenshtein,5,f,1,2 3,2T,f_f
+levenshtein,5,g_def,1,2 3 5 9 10 11 12,2F 2T 5F,f_f
+levenshtein,5,efdef,1,2 3,2T,f_f
+levenshtein,5,efg_f,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,f_f
+levenshtein,5,g_f,1,2 3 5 9 10 11 12,2F 2T 5F,f_f
+levenshtein,5,eff,1,2 3,2T,f_f
+levenshtein,5,e,1,2 3,2T,f_f
+levenshtein,5,g,1,2 3,2T,f_f
+levenshtein,5,_,1,2 3,2T,f_f
+levenshtein,5,fg_f,0,2 3 5 6,2F 2T 5T,f_f
+levenshtein,5,f_f,0,2 3 5 6,2F 2T 5T,f_f
+levenshtein,5,_f,1,2 3,2T,f_f
+levenshtein,5,ff,1,2 3,2T,f_f
+levenshtein,5,f_,1,2 3,2T,f_f
+levenshtein,6,hello_olleh,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,o_o
+levenshtein,6,hello_,1,2 3,2T,o_o
+levenshtein,6,olleh,1,2 3,2T,o_o
+levenshtein,6,hel,1,2 3,2T,o_o
+levenshtein,6,lo_,1,2 3,2T,o_o
+levenshtein,6,oll,1,2 3,2T,o_o
+levenshtein,6,eh,1,2 3,2T,o_o
+levenshtein,6,lo_olleh,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,o_o
+levenshtein,6,lo_eh,1,2 3 5 9 10 11 12,2F 2T 5F,o_o
+levenshtein,6,lo_oll,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,o_o
+levenshtein,6,lo,1,2 3,2T,o_o
+levenshtein,6,_o,1,2 3,2T,o_o
+levenshtein,6,ll,1,2 3,2T,o_o
+levenshtein,6,_oll,1,2 3,2T,o_o
+levenshtein,6,loll,1,2 3,2T,o_o
+levenshtein,6,lo_o,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,o_o
+levenshtein,6,l,1,2 3,2T,o_o
+levenshtein,6,o,1,2 3,2T,o_o
+levenshtein,6,_,1,2 3,2T,o_o
+levenshtein,6,o_o,0,2 3 5 6,2F 2T 5T,o_o
+levenshtein,6,oo,1,2 3,2T,o_o
+levenshtein,6,o_,1,2 3,2T,o_o
+longest_common_subsequence,1,thisisatest_testing123testing,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,thisisatest_tes,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,thisisat,1,2 3,2T,ss_s
+longest_common_subsequence,1,est_tes,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,this,1,2 3,2T,ss_s
+longest_common_subsequence,1,isat,1,2 3,2T,ss_s
+longest_common_subsequence,1,est_,1,2 3,2T,ss_s
+longest_common_subsequence,1,tes,1,2 3,2T,ss_s
+longest_common_subsequence,1,isatest_tes,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,thisest_tes,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,thistes,1,2 3,2T,ss_s
+longest_common_subsequence,1,thisest_,1,2 3,2T,ss_s
+longest_common_subsequence,1,th,1,2 3,2T,ss_s
+longest_common_subsequence,1,is,1,2 3,2T,ss_s
+longest_common_subsequence,1,es,1,2 3,2T,ss_s
+longest_common_subsequence,1,t_,1,2 3,2T,ss_s
+longest_common_subsequence,1,te,1,2 3,2T,ss_s
+longest_common_subsequence,1,s,1,2 3,2T,ss_s
+longest_common_subsequence,1,isest_tes,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,ist_tes,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,isestes,1,2 3,2T,ss_s
+longest_common_subsequence,1,isest_s,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,est_s,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,ist_s,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,isess,1,2 3,2T,ss_s
+longest_common_subsequence,1,isest_,1,2 3,2T,ss_s
+longest_common_subsequence,1,i,1,2 3,2T,ss_s
+longest_common_subsequence,1,e,1,2 3,2T,ss_s
+longest_common_subsequence,1,t,1,2 3,2T,ss_s
+longest_common_subsequence,1,_,1,2 3,2T,ss_s
+longest_common_subsequence,1,sest_s,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,sst_s,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,st_s,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,ss_s
+longest_common_subsequence,1,ss_s,0,2 3 5 6,2F 2T 5T,ss_s
+longest_common_subsequence,1,s_s,1,2 3 5 6,2F 2T 5T,ss_s
+longest_common_subsequence,1,sss,1,2 3,2T,ss_s
+longest_common_subsequence,1,ss_,1,2 3,2T,ss_s
+longest_common_subsequence,2,abcbdab_bdcaba,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,abcbdab,1,2 3,2T,bb_b
+longest_common_subsequence,2,_bdcaba,1,2 3,2T,bb_b
+longest_common_subsequence,2,abcb,1,2 3,2T,bb_b
+longest_common_subsequence,2,dab_,1,2 3,2T,bb_b
+longest_common_subsequence,2,bdca,1,2 3,2T,bb_b
+longest_common_subsequence,2,ba,1,2 3,2T,bb_b
+longest_common_subsequence,2,dab_bdcaba,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,abcbbdcaba,1,2 3,2T,bb_b
+longest_common_subsequence,2,abcbdab_ba,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,abc,1,2 3,2T,bb_b
+longest_common_subsequence,2,bda,1,2 3,2T,bb_b
+longest_common_subsequence,2,b_b,1,2 3 5 6,2F 2T 5T,bb_b
+longest_common_subsequence,2,a,1,2 3,2T,bb_b
+longest_common_subsequence,2,bdab_ba,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,abcb_ba,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,ab,1,2 3,2T,bb_b
+longest_common_subsequence,2,cb,1,2 3,2T,bb_b
+longest_common_subsequence,2,_b,1,2 3,2T,bb_b
+longest_common_subsequence,2,cb_ba,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,ab_ba,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,abcba,1,2 3,2T,bb_b
+longest_common_subsequence,2,abcb_b,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,cb_b,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,ab_b,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,b,1,2 3,2T,bb_b
+longest_common_subsequence,2,c,1,2 3,2T,bb_b
+longest_common_subsequence,2,_,1,2 3,2T,bb_b
+longest_common_subsequence,2,bcb_b,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,bb_b
+longest_common_subsequence,2,bb_b,0,2 3 5 6,2F 2T 5T,bb_b
+longest_common_subsequence,2,bbb,1,2 3,2T,bb_b
+longest_common_subsequence,2,bb_,1,2 3,2T,bb_b
+longest_common_subsequence,3,TATAGC_TAGCAG,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATAGC_,1,2 3,2T,TT_T
+longest_common_subsequence,3,TAGCAG,1,2 3,2T,TT_T
+longest_common_subsequence,3,TAT,1,2 3,2T,TT_T
+longest_common_subsequence,3,AGC,1,2 3,2T,TT_T
+longest_common_subsequence,3,_TA,1,2 3,2T,TT_T
+longest_common_subsequence,3,GCA,1,2 3,2T,TT_T
+longest_common_subsequence,3,G,1,2 3,2T,TT_T
+longest_common_subsequence,3,AGC_TAGCAG,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TAT_TAGCAG,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATAGCGCAG,1,2 3,2T,TT_T
+longest_common_subsequence,3,TATAGC_TAG,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,AGC_TAG,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TAT_TAG,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATAGCG,1,2 3,2T,TT_T
+longest_common_subsequence,3,TATAGC_TA,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,AGC_TA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TAT_TA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATAGC,1,2 3,2T,TT_T
+longest_common_subsequence,3,TA,1,2 3,2T,TT_T
+longest_common_subsequence,3,GC,1,2 3,2T,TT_T
+longest_common_subsequence,3,_T,1,2 3,2T,TT_T
+longest_common_subsequence,3,A,1,2 3,2T,TT_T
+longest_common_subsequence,3,TAGC_TA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATA_TA,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TA_TA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATAA,1,2 3,2T,TT_T
+longest_common_subsequence,3,TATA_T,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TA_T,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TATA,1,2 3,2T,TT_T
+longest_common_subsequence,3,T,1,2 3,2T,TT_T
+longest_common_subsequence,3,_,1,2 3,2T,TT_T
+longest_common_subsequence,3,ATA_T,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TTA_T,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,TT_T
+longest_common_subsequence,3,TT_T,0,2 3 5 6,2F 2T 5T,TT_T
+longest_common_subsequence,3,T_T,1,2 3 5 6,2F 2T 5T,TT_T
+longest_common_subsequence,3,TTT,1,2 3,2T,TT_T
+longest_common_subsequence,3,TT_,1,2 3,2T,TT_T
+longest_common_subsequence,4,ABCBDAB_BDCABA,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,ABCBDAB,1,2 3,2T,BB_B
+longest_common_subsequence,4,_BDCABA,1,2 3,2T,BB_B
+longest_common_subsequence,4,ABCB,1,2 3,2T,BB_B
+longest_common_subsequence,4,DAB_,1,2 3,2T,BB_B
+longest_common_subsequence,4,BDCA,1,2 3,2T,BB_B
+longest_common_subsequence,4,BA,1,2 3,2T,BB_B
+longest_common_subsequence,4,DAB_BDCABA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,ABCBBDCABA,1,2 3,2T,BB_B
+longest_common_subsequence,4,ABCBDAB_BA,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,ABC,1,2 3,2T,BB_B
+longest_common_subsequence,4,BDA,1,2 3,2T,BB_B
+longest_common_subsequence,4,B_B,1,2 3 5 6,2F 2T 5T,BB_B
+longest_common_subsequence,4,A,1,2 3,2T,BB_B
+longest_common_subsequence,4,BDAB_BA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,ABCB_BA,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,AB,1,2 3,2T,BB_B
+longest_common_subsequence,4,CB,1,2 3,2T,BB_B
+longest_common_subsequence,4,_B,1,2 3,2T,BB_B
+longest_common_subsequence,4,CB_BA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,AB_BA,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,ABCBA,1,2 3,2T,BB_B
+longest_common_subsequence,4,ABCB_B,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,CB_B,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,AB_B,1,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,B,1,2 3,2T,BB_B
+longest_common_subsequence,4,C,1,2 3,2T,BB_B
+longest_common_subsequence,4,_,1,2 3,2T,BB_B
+longest_common_subsequence,4,BCB_B,0,2 3 5 6 9 10 11 12,2F 2T 5F 5T,BB_B
+longest_common_subsequence,4,BB_B,0,2 3 5 6,2F 2T 5T,BB_B
+longest_common_subsequence,4,BBB,1,2 3,2T,BB_B
+longest_common_subsequence,4,BB_,1,2 3,2T,BB_B
